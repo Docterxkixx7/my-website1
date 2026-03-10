@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>{
+            font-family: Arial, sans-serif;
+            margin:0;
+            background:#f4f4f4;
+        }
+
+        header{
+            background:#333;
+            color:white;
+            padding:15px;
+            text-align:center;
+        }
+
+        nav{
+            background:#555;
+            padding:10px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            margin:0 10px;
+            text-decoration:none;
+        }
+
+        nav a:hover{
+            text-decoration:underline;
+        }
+
+        .container{
+            padding:20px;
+        }
+
+        footer{
+            background:#333;
+            color:white;
+            text-align:center;
+            padding:10px;
+            position:fixed;
+            bottom:0;
+            width:100%;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>ยินดีต้อนรับสู่เว็บไซต์ของฉัน</h1>
+</header>
+
+<nav>
+    <a href="#">หน้าแรก</a>
+    <a href="#">เกี่ยวกับ</a>
+    <a href="#">ติดต่อ</a>
+</nav>
+
+<div class="container">
+    <h2>เนื้อหาเว็บไซต์</h2>
+    <p>นี่คือตัวอย่างเว็บไซต์ HTML แบบง่าย</p>
+
+    <button onclick="showMessage()">กดปุ่มนี้</button>
+</div>
+
+<footer>
+    <p>© 2026 เว็บไซต์ของฉัน</p>
+</footer>
+
+<script>
+function showMessage(){
+    alert("สวัสดี! ขอบคุณที่เข้ามาเว็บไซต์");
+}
+</script>
+ 
+</body>
+</html>
